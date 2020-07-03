@@ -61,4 +61,4 @@ Some features that can be added:
 ### References
 1. [FourSquare Places API](https://developer.foursquare.com/docs/api-reference/venues/search/)
 2. [Yelp Business Matching API](https://www.yelp.com/developers/documentation/v3/business_match)
-3. [Yelp Business Details API](3.	https://www.yelp.com/developers/documentation/v3/business)
+3. [Yelp Business Details API](https://www.yelp.com/developers/documentation/v3/business)
