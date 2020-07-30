@@ -1,1 +1,61 @@
-#
+# Web Mobile -  Summer 2020
+## Team Members
+| Members | Roles and Responsibilities |
+| ------ | ------- |
+| Jonathan Wolfe | Integrating APIs, UI design, Hardware(GPS) |
+| Rod Skoglund | Adding and Updating favorites to FireBase, Speech-To-Text |
+| Anshit Saxena | FireBase integration and Authentication, Report and WIKI |
+## Introduction
+We are extending our Web Project which was a MEAN stack web application. The idea of that project was to get information about places around the users.
+We have authentication using FireBase Auth.
+* Database used is the FireBase Database
+* To get list of places, Google Places API is being used
+* To get information about a particular place, Google MyBusiness API is used which gives us the reviews.
+* The users have the ability to save their favorite places and for storage we are using the FireBase Database. 
+* Users can navigate to the places using Google Maps embedded in the app.
+* We are using the GPS and Speech-To-text using an audio recorder.
+## Tools and Technologies
+* Android Studio
+* Draw.IO
+* FireBase Auth
+* FireBase Database
+## APIs
+* FireBase
+* Google Maps API
+* Places API
+* Google MyBusiness API
+## Hardware
+* GPS
+* Audio Recorder
+### Activities
+* Login
+* SignUp
+* ForgotPassword
+* Favorites
+* Mapping
+* PlaceDetails
+## Layouts
+* Relative Layout
+* Linear Layout
+## Workflows
+### Navigation
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/Flowies/Base.jpg)
+### Backend Flow - Authentication
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/Flowies/Auth.jpg)
+### Backend Flow - Facorites
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/Flowies/Favorites.jpg)
+## UI Screenshots
+![]()
+## Issues
+
+
+## Future Work
+
+
+## Youtube Video
+[![Video Demonstration](https://img.youtube.com/vi/83NVjutD2tM/0.jpg)](https://www.youtube.com/watch?v=83NVjutD2tM)
+
+### References
+1. [FourSquare Places API](https://developer.foursquare.com/docs/api-reference/venues/search/)
+2. [Yelp Business Matching API](https://www.yelp.com/developers/documentation/v3/business_match)
+3. [Yelp Business Details API](https://www.yelp.com/developers/documentation/v3/business)
