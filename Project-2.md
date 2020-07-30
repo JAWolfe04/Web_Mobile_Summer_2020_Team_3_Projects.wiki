@@ -45,7 +45,22 @@ We have authentication using FireBase Auth.
 ### Backend Flow - Facorites
 ![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/Flowies/Favorites.jpg)
 ## UI Screenshots
-![]()
+### Login Page
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/Login.jpg)
+### Sign Up Page
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/Signin.jpg)
+### Signing up with a new user
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/Signindetails.jpg)
+### FireBase User Created
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/FireBaseuser.JPG)
+### Loging In
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/LoginDetails.jpg)
+### Main Page
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/MainPage.jpg)
+### Forgot Password Page
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/Forgotpassword.jpg)
+### Getting the Recovery Mail
+![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/ForgotPasswordMail.jpg)
 ## Issues
 
 
