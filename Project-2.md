@@ -61,12 +61,9 @@ We have authentication using FireBase Auth.
 ![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/Forgotpassword.jpg)
 ### Getting the Recovery Mail
 ![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/ForgotPasswordMail.jpg)
-## Issues
-
-
 ## Future Work
-
-
+* Adding Calendar Events
+* Adding Embedded Directions to Maps
 ## Youtube Video
 [![Video Demonstration](https://img.youtube.com/vi/83NVjutD2tM/0.jpg)](https://www.youtube.com/watch?v=83NVjutD2tM)
 
