@@ -61,11 +61,24 @@ We have authentication using FireBase Auth.
 ![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/Forgotpassword.jpg)
 ### Getting the Recovery Mail
 ![](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/UI%20screenshots/ForgotPasswordMail.jpg)
+
+### Main Search Page
+![Main Search Page](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/MapActivity.png)  
+
+### Results List Page
+![Results List Page](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/ResultsActivity.png)  
+
+### Place Info Page
+![Place Info Page](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/PlaceActivity.png)  
+
+### Favorites Page
+![Favorites Page](https://github.com/JAWolfe04/Web_Mobile_Summer_2020_Team_3_Projects/blob/master/Project_Exam_2/Documentation/FavoritesActivity.png)  
+
 ## Future Work
 * Adding Calendar Events
 * Adding Embedded Directions to Maps
 ## Youtube Video
-[![Video Demonstration](https://img.youtube.com/vi/83NVjutD2tM/0.jpg)](https://www.youtube.com/watch?v=83NVjutD2tM)
+[![Video Demonstration](https://img.youtube.com/vi/xTPALYOujt0/0.jpg)](https://www.youtube.com/watch?v=xTPALYOujt0)
 
 ### References
 1. [Android Studio](https://developer.android.com/studio)
