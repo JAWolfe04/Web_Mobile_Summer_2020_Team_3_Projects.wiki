@@ -68,6 +68,9 @@ We have authentication using FireBase Auth.
 [![Video Demonstration](https://img.youtube.com/vi/83NVjutD2tM/0.jpg)](https://www.youtube.com/watch?v=83NVjutD2tM)
 
 ### References
-1. [FourSquare Places API](https://developer.foursquare.com/docs/api-reference/venues/search/)
-2. [Yelp Business Matching API](https://www.yelp.com/developers/documentation/v3/business_match)
-3. [Yelp Business Details API](https://www.yelp.com/developers/documentation/v3/business)
+1. [Android Studio](https://developer.android.com/studio)
+2. [FireBase](https://firebase.google.com/)
+3. [Places API](https://developers.google.com/places/web-service/overview)
+4. [Google MyBusiness API](https://developers.google.com/my-business)
+5. [Maps API](https://developers.google.com/maps/documentation)
+6. [Draw.IO](https://www.draw.io/)
